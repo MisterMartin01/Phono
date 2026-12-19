@@ -1,2 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<extensions><plugins><plugin name="Phono" version="0.2.1" minTarget="8.0" maxTarget="9.*"><title lang="EN">P H O N O .</title><desc lang="EN">Server-side vinyl DSP; global player transcoding rules; experimental.</desc><url>https://github.com/MisterMartin01/Phono/releases/download/0.2.1/Phono.zip</url><sha>068f778855adc95c7f85be286cbf634da17b85f8</sha></plugin></plugins></extensions>
+<extensions>
+  <details><title lang="EN">Soundfield — Phono</title></details>
+  <plugins>
+    <plugin name="Phono" version="0.3.1" minTarget="9.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" url="https://github.com/MisterMartin01/Phono/releases/download/0.3.1/Phono-0.3.1.zip" sha="5181dd02066819436c5cef2cf170f80b19dfa75d" link="https://github.com/MisterMartin01/Phono">
+      <title lang="EN">P H O N O .</title>
+      <desc lang="EN">Original 24-sample vinyl engine with FLOW, bass boost and NULL.</desc>
+    </plugin>
+  </plugins>
+</extensions>
