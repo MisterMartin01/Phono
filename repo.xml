@@ -1,10 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <extensions>
-  <details><title lang="EN">Soundfield — Phono</title></details>
+  <details>
+    <title lang="EN">Soundfield — Phono</title>
+  </details>
   <plugins>
-    <plugin name="Phono" version="0.3.1" minTarget="9.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" url="https://github.com/MisterMartin01/Phono/releases/download/0.3.1/Phono-0.3.1.zip" sha="5181dd02066819436c5cef2cf170f80b19dfa75d" link="https://github.com/MisterMartin01/Phono">
+    <plugin name="Phono" version="0.3.2" minTarget="9.0" maxTarget="9.*" category="misc" creator="Soundfield / Martin Presseau" url="https://github.com/MisterMartin01/Phono/releases/download/0.3.2/Phono-0.3.2.zip" sha="e7391eb433df32ddd06e9bb3d35aac1503ac374c" link="https://github.com/MisterMartin01/Phono">
       <title lang="EN">P H O N O .</title>
-      <desc lang="EN">Original 24-sample vinyl engine with FLOW, bass boost and NULL.</desc>
+      <desc lang="EN">Original 24-sample engine with FLOW, bass boost, NULL and Soundfield mobile faceplate.</desc>
     </plugin>
   </plugins>
 </extensions>
