@@ -4,13 +4,13 @@
     <title lang="EN">Soundfield — Phono</title>
   </details>
   <plugins>
-    <plugin name="Phono" version="0.3.3" minTarget="9.0" maxTarget="9.*">
+    <plugin name="Phono" version="0.3.4" minTarget="9.0" maxTarget="9.*">
       <title lang="EN">P H O N O .</title>
-      <desc lang="EN">Original 24-sample engine with Soundfield mobile faceplate and direct non-cached UI.</desc>
+      <desc lang="EN">Original 24-sample engine, pedal-only mobile interface and automatic per-player routing.</desc>
       <category>misc</category>
       <creator>Soundfield / Martin Presseau</creator>
-      <url>https://github.com/MisterMartin01/Phono/releases/download/0.3.3/Phono-0.3.3.zip</url>
-      <sha>b897880c39198fdd4f5466c9c300c0cf247bb81d</sha>
+      <url>https://github.com/MisterMartin01/Phono/releases/download/0.3.4/Phono-0.3.4.zip</url>
+      <sha>c68922a24f14a7816a33044cd1c96fa043ecdad9</sha>
       <link>https://github.com/MisterMartin01/Phono</link>
     </plugin>
   </plugins>
