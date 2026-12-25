@@ -1,17 +1,2 @@
-<?xml version='1.0' encoding='utf-8'?>
-<extensions>
-  <details>
-    <title lang="EN">Soundfield — Phono</title>
-  </details>
-  <plugins>
-    <plugin name="Phono" version="0.3.4" minTarget="9.0" maxTarget="9.*">
-      <title lang="EN">P H O N O .</title>
-      <desc lang="EN">Original 24-sample engine, pedal-only mobile interface and automatic per-player routing.</desc>
-      <category>misc</category>
-      <creator>Soundfield / Martin Presseau</creator>
-      <url>https://github.com/MisterMartin01/Phono/releases/download/0.3.4/Phono-0.3.4.zip</url>
-      <sha>c68922a24f14a7816a33044cd1c96fa043ecdad9</sha>
-      <link>https://github.com/MisterMartin01/Phono</link>
-    </plugin>
-  </plugins>
-</extensions>
+<?xml version="1.0" encoding="UTF-8"?>
+<extensions><plugins><plugin name="Phono" version="0.3.5" minTarget="8.0" maxTarget="9.*"><title lang="EN">PHONO · Quad Suite</title><desc lang="EN">Quad Suite companion faceplate with authentic recorded vinyl, FLOW, bass boost and NULL.</desc><url>https://github.com/MisterMartin01/Phono/releases/download/0.3.5/Phono-0.3.5.zip</url><sha>935eca00d53bbfd79d92d6fb153fe22d067cc239</sha></plugin></plugins></extensions>
